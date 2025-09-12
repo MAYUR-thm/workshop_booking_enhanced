@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Workshop Booking System - UI/UX Enhancement
 Project Overview
 This project involved a comprehensive redesign of the FOSSEE Workshop Booking interface to improve user experience, accessibility, and visual design. The focus was on creating a mobile-first responsive design while enhancing the desktop experience.
@@ -152,3 +153,7 @@ Calendar integration
 Real-time availability updates
 
 Multi-language support
+=======
+# workshop_booking_enhanced
+UI/UX enhancement of FOSSEE Workshop Booking site for screening task.
+>>>>>>> 0a9ac0ada8e0279a7930c7b2b8b9a5e456afa9db
