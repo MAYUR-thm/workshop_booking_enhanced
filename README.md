@@ -53,6 +53,19 @@ Screen reader compatibility
 
 Color contrast compliance
 
+image before inhancement
+-desktop
+screenshots\before-home.png.jpg
+-mobile
+screenshots\before-mobile.png.jpg
+
+image after inhancement
+-desktop
+screenshots\after-home1.png
+screenshots\after-home2.png
+-mobile
+screenshots\after-mobile1.png
+screenshots\after-mobile2.png
 
 Design Philosophy
 1. Design Principles
