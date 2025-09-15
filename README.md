@@ -28,6 +28,7 @@ python manage.py runserver
 
 # if you get CMS error then stop the localhost server and run below commands in your cmd
 python manage.py migrate
+
 python manage.py createsuperuser
 # then restart the server
 python manage.py runserver
