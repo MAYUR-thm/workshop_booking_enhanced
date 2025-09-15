@@ -14,6 +14,25 @@ git clone https://github.com/your-username/workshop-booking-enhanced.git
 # Navigate to project directory
 cd workshop-booking-enhanced
 
+# create vertual environment
+py -3.11 -m venv venv
+
+# Activate the static files
+venv\Scripts\activate
+
+# install the requirements
+pip install -r requirements.txt
+
+# run the localhost server
+python manage.py runserver
+
+# if you get CMS error then stop the localhost server and run below commands in your cmd
+python manage.py migrate
+python manage.py createsuperuser
+# then restart the server
+python manage.py runserver
+# go on localhost8000 on your browser and get the ui
+
 # Open in browser (no build process required)
 open index.html
 Technology Stack
